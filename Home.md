@@ -53,4 +53,11 @@
 		<property name="config"  ref="redissonPoolConfig"/>
 	</bean>
 
-  
+
+**5.  集群配置（ClusterServersConfig）** 
+
+**6. 主从读写分离配置（MasterSlaveServersConfig）**
+
+**7. 基于哨兵监控配置（SentinelServersConfig）**
+
+**8. ElasticacheServersConfig配置**
